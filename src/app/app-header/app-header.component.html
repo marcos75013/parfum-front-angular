@@ -68,8 +68,26 @@
     </button>
   </div>
 
-  <div class="promo-bar">
-    🔥 Les meilleures affaires parfum du moment
+  <div class="christmas-banner" aria-label="Sélection de Noël">
+    <span class="christmas-banner__sparkle" aria-hidden="true">✦</span>
+
+    <div class="christmas-banner__copy">
+      <span class="christmas-banner__eyebrow">Édition de Noël</span>
+      <span class="christmas-banner__message">
+        Des parfums d’exception à glisser sous le sapin
+      </span>
+    </div>
+
+    <a
+      routerLink="/parfums"
+      class="christmas-banner__link"
+      (click)="closeMenu()"
+    >
+      Découvrir les nouveautés
+      <span aria-hidden="true">→</span>
+    </a>
+
+    <span class="christmas-banner__snowflake" aria-hidden="true">❄</span>
   </div>
 
   <div
