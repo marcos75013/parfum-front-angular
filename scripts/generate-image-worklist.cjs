@@ -11,6 +11,8 @@ const outputPath = path.join(
   '../public/data/product-image-sources.json'
 );
 
+const monthLabel = 'Décembre 2026';
+
 function cleanSearchName(name) {
   return String(name)
     .replace(/\(Format Testeur\)/gi, '')
@@ -28,11 +30,10 @@ const parfums = JSON.parse(
   fs.readFileSync(inputPath, 'utf8')
 );
 
-// NOVEMBRE 2026 : nouveautés à valider
 const nouveautes = parfums.filter(
   (parfum) =>
     parfum.nouveaute === true &&
-    parfum.moisNouveaute === 'Novembre 2026'
+    parfum.moisNouveaute === monthLabel
 );
 
 const worklist = nouveautes.map((parfum, index) => {
@@ -60,5 +61,5 @@ fs.writeFileSync(
 
 console.log(`✅ Worklist générée : ${outputPath}`);
 console.log(`📦 Catalogue complet : ${parfums.length} produits`);
-console.log(`✨ Nouveautés Novembre 2026 : ${nouveautes.length}`);
+console.log(`✨ Nouveautés ${monthLabel} : ${nouveautes.length}`);
 console.log(`🔎 Produits à rechercher : ${worklist.length}`);

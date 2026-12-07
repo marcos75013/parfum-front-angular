@@ -9,7 +9,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:parfum-app": "node dist/parfum-app/server/server.mjs",
-    "images:prepare": "node scripts/prepare-perfume-images.js"
+    "images:prepare": "node scripts/update-catalog.cjs"
   },
   "private": true,
   "packageManager": "npm@10.9.4",

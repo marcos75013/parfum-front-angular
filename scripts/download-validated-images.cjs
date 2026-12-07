@@ -34,6 +34,50 @@ function getExtensionFromUrl(url) {
   return '.jpg';
 }
 
+function getExtensionFromImage(buffer, contentType = '', url = '') {
+  if (
+    buffer.length >= 12 &&
+    buffer.toString('ascii', 0, 4) === 'RIFF' &&
+    buffer.toString('ascii', 8, 12) === 'WEBP'
+  ) {
+    return '.webp';
+  }
+
+  if (
+    buffer.length >= 8 &&
+    buffer.subarray(0, 8).equals(
+      Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])
+    )
+  ) {
+    return '.png';
+  }
+
+  if (
+    buffer.length >= 3 &&
+    buffer[0] === 0xff &&
+    buffer[1] === 0xd8 &&
+    buffer[2] === 0xff
+  ) {
+    return '.jpg';
+  }
+
+  if (
+    buffer.length >= 12 &&
+    buffer.toString('ascii', 4, 8) === 'ftyp' &&
+    ['avif', 'avis'].includes(buffer.toString('ascii', 8, 12))
+  ) {
+    return '.avif';
+  }
+
+  const normalizedContentType = String(contentType).toLowerCase();
+  if (normalizedContentType.includes('image/webp')) return '.webp';
+  if (normalizedContentType.includes('image/avif')) return '.avif';
+  if (normalizedContentType.includes('image/png')) return '.png';
+  if (normalizedContentType.includes('image/jpeg')) return '.jpg';
+
+  return getExtensionFromUrl(url);
+}
+
 function publicPathToLocalPath(publicPath) {
   if (!publicPath || !String(publicPath).startsWith('/images/parfums/')) {
     return null;
@@ -42,7 +86,7 @@ function publicPathToLocalPath(publicPath) {
   return path.join(imagesDir, path.basename(publicPath));
 }
 
-async function downloadImage(url, outputPath) {
+async function downloadImage(url) {
   const response = await fetch(url, {
     headers: {
       'User-Agent': 'Mozilla/5.0',
@@ -67,7 +111,39 @@ async function downloadImage(url, outputPath) {
     throw new Error('Image trop petite ou invalide');
   }
 
-  fs.writeFileSync(outputPath, buffer);
+  return {
+    buffer,
+    extension: getExtensionFromImage(buffer, contentType, url),
+  };
+}
+
+function normalizeExistingImage(group) {
+  const currentPath = publicPathToLocalPath(group.localImage);
+  if (!currentPath || !fs.existsSync(currentPath)) return false;
+
+  const buffer = fs.readFileSync(currentPath);
+  const actualExtension = getExtensionFromImage(buffer, '', currentPath);
+  const currentExtension = path.extname(currentPath).toLowerCase();
+
+  if (actualExtension === currentExtension) return true;
+
+  const correctedPath = path.join(
+    imagesDir,
+    `${path.basename(currentPath, currentExtension)}${actualExtension}`
+  );
+
+  if (!fs.existsSync(correctedPath)) {
+    // Conserver l'ancien chemin : d'autres produits du catalogue peuvent
+    // encore référencer cette image mutualisée.
+    fs.copyFileSync(currentPath, correctedPath);
+  }
+
+  group.localImage = `/images/parfums/${path.basename(correctedPath)}`;
+  console.log(
+    `🧭 Extension corrigée : ${path.basename(currentPath)} → ${path.basename(correctedPath)}`
+  );
+
+  return true;
 }
 
 async function main() {
@@ -87,19 +163,17 @@ async function main() {
       continue;
     }
 
-    const ext = getExtensionFromUrl(group.imageUrl);
-    const fileName = `${slugify(group.representativeName)}${ext}`;
-    const localPath = path.join(imagesDir, fileName);
-    const publicPath = `/images/parfums/${fileName}`;
+    const baseFileName = slugify(group.representativeName);
     const forceDownload = group.forceDownload === true;
     const previousLocalPath = publicPathToLocalPath(group.localImage);
 
     try {
-      if (fs.existsSync(localPath) && !forceDownload) {
-        group.localImage = publicPath;
+      if (!forceDownload && normalizeExistingImage(group)) {
         delete group.downloadError;
         reused++;
-        console.log(`♻️ ${i + 1}/${groups.length} déjà présente : ${fileName}`);
+        console.log(
+          `♻️ ${i + 1}/${groups.length} déjà présente : ${path.basename(group.localImage)}`
+        );
         continue;
       }
 
@@ -109,15 +183,17 @@ async function main() {
         console.log(`⬇️ ${i + 1}/${groups.length} ${group.representativeName}`);
       }
 
-      // On télécharge d'abord dans un fichier temporaire.
-      // Ainsi, si le téléchargement échoue, l'ancienne image locale reste intacte.
+      const downloadedImage = await downloadImage(group.imageUrl);
+      const fileName = `${baseFileName}${downloadedImage.extension}`;
+      const localPath = path.join(imagesDir, fileName);
+      const publicPath = `/images/parfums/${fileName}`;
       const tempPath = `${localPath}.tmp`;
 
       if (fs.existsSync(tempPath)) {
         fs.unlinkSync(tempPath);
       }
 
-      await downloadImage(group.imageUrl, tempPath);
+      fs.writeFileSync(tempPath, downloadedImage.buffer);
 
       // Remplacement atomique du fichier cible.
       if (fs.existsSync(localPath)) {
@@ -126,9 +202,13 @@ async function main() {
 
       fs.renameSync(tempPath, localPath);
 
-      // Si l'extension / le nom local a changé, supprimer l'ancien fichier
-      // seulement après que la nouvelle image a été téléchargée avec succès.
-
+      if (
+        previousLocalPath &&
+        previousLocalPath !== localPath &&
+        fs.existsSync(previousLocalPath)
+      ) {
+        fs.unlinkSync(previousLocalPath);
+      }
 
       group.localImage = publicPath;
       delete group.downloadError;

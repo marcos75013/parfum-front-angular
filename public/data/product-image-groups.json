@@ -1,1231 +1,534 @@
 [
   {
-    "groupKey": "paco rabanne million gold",
-    "representativeName": "Paco Rabanne Million Gold 100ml Eau De Parfum",
-    "searchQuery": "Paco Rabanne Million Gold 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/paco-rabanne/3349668630356_08/million-gold___240726.jpg",
-    "sourceUrl": "https://www.notino.fr/rabanne/million-gold-eau-de-parfum-pour-homme/",
-    "localImage": "/images/parfums/paco-rabanne-million-gold-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 64,
-        "nom": "Paco Rabanne Million Gold 100ml Eau De Parfum + Deodorant 150ml + Mini 10ml Eau De Parfum",
-        "type": "coffret",
-        "genre": "Homme"
-      },
-      {
-        "index": 65,
-        "nom": "Paco Rabanne Million Gold 50ml Eau De Parfum + Mascara Famous Deep Black 8ml",
-        "type": "coffret",
-        "genre": "Femme"
-      },
-      {
-        "index": 66,
-        "nom": "Paco Rabanne Million Gold 90ml Eau De Parfum + Lait Corps 100ml + Miniature 10ml",
-        "type": "coffret",
-        "genre": "Femme"
-      },
-      {
-        "index": 67,
-        "nom": "Paco Rabanne Million Gold 90ml Eau De Parfum + Mascara Eyephoria Rockstar 8ml",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "elie saab essence no 1 rose essence de",
-    "representativeName": "Elie Saab Essence No.1 Rose 100ml Essence De Parfum",
-    "searchQuery": "Elie Saab Essence No.1 Rose 100ml Essence De Parfum perfume bottle",
-    "imageUrl": "https://fimgs.net/photogram/p1200/x7/ut/XAvvdb137JBD0f6z.jpg",
-    "sourceUrl": "https://www.fragrantica.de/Parfum/Elie-Saab/Essence-No-1-Rose-25914.html",
-    "localImage": "/images/parfums/elie-saab-essence-no-1-rose-100ml-essence-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 14,
-        "nom": "Elie Saab Essence No.1 Rose 100ml Essence De Parfum",
-        "type": "standard",
-        "genre": "Homme"
-      },
-      {
-        "index": 15,
-        "nom": "Elie Saab Essence No.1 Rose 100ml Essence De Parfum",
-        "type": "standard",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "elie saab essence no 4 oud essence de",
-    "representativeName": "Elie Saab Essence No.4 Oud 100ml Essence De Parfum",
-    "searchQuery": "Elie Saab Essence No.4 Oud 100ml Essence De Parfum perfume bottle",
-    "imageUrl": "https://fimgs.net/photogram/p1200/pl/xm/FuDT2EypgRnye0fy.jpg",
-    "sourceUrl": "https://www.fragrantica.fr/parfum/Elie-Saab/Essence-No-4-Oud-25917.html",
-    "localImage": "/images/parfums/elie-saab-essence-no-4-oud-100ml-essence-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 16,
-        "nom": "Elie Saab Essence No.4 Oud 100ml Essence De Parfum",
-        "type": "standard",
-        "genre": "Homme"
-      },
-      {
-        "index": 17,
-        "nom": "Elie Saab Essence No.4 Oud 100ml Essence De Parfum",
-        "type": "standard",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "parfums de marly pegasus exclusif",
-    "representativeName": "Parfums De Marly Pegasus Exclusif 125ml Eau De Parfum ( format testeur )",
-    "searchQuery": "Parfums De Marly Pegasus Exclusif 125ml Eau De Parfum ( format testeur ) perfume bottle",
-    "imageUrl": "https://i.otto.de/i/otto/dcfe7bde-6b97-5921-975b-d90441fed662/parfums-de-marly-eau-de-parfum-parfums-de-marly-pegasus-exclusif-eau-de-parfum-125ml-1-tlg-edp.jpg?$formatz$",
-    "sourceUrl": "https://www.otto.de/p/parfums-de-marly-eau-de-parfum-parfums-de-marly-pegasus-exclusif-eau-de-parfum-125ml-1-tlg-edp-S0MGD090/",
-    "localImage": "/images/parfums/parfums-de-marly-pegasus-exclusif-125ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 72,
-        "nom": "Parfums De Marly Pegasus Exclusif 125ml Eau De Parfum ( format testeur )",
-        "type": "testeur",
-        "genre": "Mixte"
-      },
-      {
-        "index": 73,
-        "nom": "Parfums De Marly Pegasus Exclusif 75ml Eau De Parfum ( format testeur )",
-        "type": "testeur",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "armani i will",
-    "representativeName": "Armani I Will 90ml Eau De Parfum ( Format Testeur )",
-    "searchQuery": "Armani I Will 90ml Eau De Parfum ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://cdn-reviews.notinoimg.com/cdn-cgi/image/width=796,height=986,fit=scale-down/images/2938ae9e-c67a-4ceb-8ef0-6ed8b9fe71d5.jpg",
-    "sourceUrl": "",
-    "localImage": "/images/parfums/armani-i-will-90ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 0,
-        "nom": "Armani I Will 90ml Eau De Parfum ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "armani si intense",
-    "representativeName": "Armani Si Intense 100ml Eau De Parfum ( Format Testeur )",
-    "searchQuery": "Armani Si Intense 100ml Eau De Parfum ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://fraguru.com/himg/o.X3NLqTxwFjB.jpg",
-    "sourceUrl": "https://www.fragrantica.it/news/Si-Eau-de-Parfum-Intense-di-Giorgio-Armani-5414.html",
-    "localImage": "/images/parfums/armani-si-intense-100ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 1,
-        "nom": "Armani Si Intense 100ml Eau De Parfum ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "atelier des ors bois sikar",
-    "representativeName": "Atelier Des Ors Bois Sikar 100ml Eau De Parfum",
-    "searchQuery": "Atelier Des Ors Bois Sikar 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_lq/atelier_des_ors/3760027140314_01-o/bois-sikar___240430.jpg",
-    "sourceUrl": "https://www.notino.at/atelier-des-ors/bois-sikar-eau-de-parfum-unisex/",
-    "localImage": "/images/parfums/atelier-des-ors-bois-sikar-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 2,
-        "nom": "Atelier Des Ors Bois Sikar 100ml Eau De Parfum (Format Testeur)",
-        "type": "testeur",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "calvin klein ck one",
-    "representativeName": "Calvin Klein Ck One 100ml Eau De Toilette ( Format Testeur )",
-    "searchQuery": "Calvin Klein Ck One 100ml Eau De Toilette ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://i.notino.com/view/calvin-klein/cakoneu_aedt45_02__6.jpg",
-    "sourceUrl": "https://www.notino.fr/calvin-klein/ck-one-eau-de-toilette-mixte/",
-    "localImage": "/images/parfums/calvin-klein-ck-one-100ml-eau-de-toilette-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 3,
-        "nom": "Calvin Klein Ck One 100ml Eau De Toilette ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "carolina herrera good girl",
-    "representativeName": "Carolina Herrera Good Girl 80ml Eau De Parfum",
-    "searchQuery": "Carolina Herrera Good Girl 80ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://www.oksouq.com/web/image/product.product/7585/image_1024/Carolina%20Herrera%20Good%20Girl%20Eau%20De%20Parfum%2080Ml%20(0)?unique=24f3378",
-    "sourceUrl": "https://www.oksouq.com/shop/carolina-herrera-good-girl-eau-de-parfum-80ml-3332",
-    "localImage": "/images/parfums/carolina-herrera-good-girl-80ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 4,
-        "nom": "Carolina Herrera Good Girl 80ml Eau De Parfum + Lait Corps 100ml",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "carolina herrera good girl blush",
-    "representativeName": "Carolina Herrera Good Girl Blush 80ml Eau De Parfum",
-    "searchQuery": "Carolina Herrera Good Girl Blush 80ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/carolina-herrera/8411061056769_03-o/good-girl-blush___231107.jpg",
-    "sourceUrl": "https://www.notino.fr/carolina-herrera/good-girl-blush-eau-de-parfum-pour-femme/",
-    "localImage": "/images/parfums/carolina-herrera-good-girl-blush-80ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 5,
-        "nom": "Carolina Herrera Good Girl Blush 80ml Eau De Parfum+ Mini 10ml Eau De Parfum",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "carolina herrera la bomba",
-    "representativeName": "Carolina Herrera La Bomba 80ml Eau De Parfum",
-    "searchQuery": "Carolina Herrera La Bomba 80ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/carolina-herrera/8411061077160_02-o/la-bomba___250707.jpg",
-    "sourceUrl": "https://www.notino.fr/carolina-herrera/la-bomba-eau-de-parfum-rechargeable-pour-femme/",
-    "localImage": "/images/parfums/carolina-herrera-la-bomba-80ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 6,
-        "nom": "Carolina Herrera La Bomba  80ml Eau De Parfum + Lait Corps 100ml",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "caron pour un homme de caron",
-    "representativeName": "Caron Pour Un Homme De Caron 125ml Eau De Toilette",
-    "searchQuery": "Caron Pour Un Homme De Caron 125ml Eau De Toilette perfume bottle",
-    "imageUrl": "https://www.parfumdo.com/68262-thickbox_default/pour-un-homme-flacon-eau-de-toilette.jpg",
-    "sourceUrl": "https://www.parfumdo.com/16743-pour-un-homme-flacon-eau-de-toilette.html",
-    "localImage": "",
-    "status": "validated",
-    "products": [
-      {
-        "index": 7,
-        "nom": "Caron Pour Un Homme De Caron 125ml Eau De Toilette + Gel Douche 75ml + Le Soir 5ml Eau De Toilette + Le Soir 5ml Eau De Parfum",
-        "type": "coffret",
-        "genre": "Homme"
-      }
-    ],
-    "forceDownload": true,
-    "downloadError": "HTTP 404"
-  },
-  {
-    "groupKey": "chanel allure homme sport",
-    "representativeName": "Chanel Allure Homme Sport 3x 20ml (= 60ml) Eau De Toilette (Travel)",
-    "searchQuery": "Chanel Allure Homme Sport 3x 20ml (= 60ml) Eau De Toilette (Travel) perfume bottle",
-    "imageUrl": "https://www.chanel.com/images/t_one/t_fragrance/q_auto:good,f_auto,fl_lossy,dpr_1.1/w_1920/allure-homme-sport-eau-de-parfum-twist-and-spray-3x0-7fl-oz--packshot-default-123500-9565569777694.jpg",
-    "sourceUrl": "https://www.chanel.com/il-en/fragrance/p/123500/allure-homme-sport-eau-extreme-twist-and-spray-refillable-bottle-eau-de-parfum/",
-    "localImage": "/images/parfums/chanel-allure-homme-sport-3x-20ml-60ml-eau-de-toilette-travel.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 8,
-        "nom": "Chanel Allure Homme Sport 3x 20ml (= 60ml) Eau De Toilette (Travel)",
-        "type": "standard",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "chopard collection agar royal",
-    "representativeName": "Chopard Collection Agar Royal 100ml Eau De Parfum",
-    "searchQuery": "Chopard Collection Agar Royal 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://fr.vesira.net/media/catalog/product/cache/8/image/650x/040ec09b1e35df139433887a97daa66f/c/h/chopard-agar-royal-eau-de-parfum-100-ml.jpg",
-    "sourceUrl": "https://fr.vesira.net/chopard-agar-royal-eau-de-parfum-100-ml-57145",
-    "localImage": "/images/parfums/chopard-collection-agar-royal-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 9,
-        "nom": "Chopard Collection Agar Royal 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "chopard collection nuit des rois",
-    "representativeName": "Chopard Collection Nuit Des Rois 100ml Eau De Parfum",
-    "searchQuery": "Chopard Collection Nuit Des Rois 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://fraguru.com/mdimg/secundar/o.63777.jpg",
-    "sourceUrl": "https://www.fragrantica.fr/parfum/Chopard/Nuit-des-Rois-55854.html",
-    "localImage": "/images/parfums/chopard-collection-nuit-des-rois-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 10,
-        "nom": "Chopard Collection Nuit Des Rois 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "chopard collection rose seljuke",
-    "representativeName": "Chopard Collection Rose Seljuke 100ml Eau De Parfum",
-    "searchQuery": "Chopard Collection Rose Seljuke 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/chopard/7640177367471_02-o/gardens-of-paradise-rose-seljuke___200331.jpg",
-    "sourceUrl": "https://www.notino.be/chopard/gardens-of-paradise-rose-seljuke-eau-de-parfum-mixte/",
-    "localImage": "/images/parfums/chopard-collection-rose-seljuke-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 11,
-        "nom": "Chopard Collection Rose Seljuke 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "dior hypnotic poison",
-    "representativeName": "Dior Hypnotic Poison 100ml Eau De Toilette",
-    "searchQuery": "Dior Hypnotic Poison 100ml Eau De Toilette perfume bottle",
-    "imageUrl": "https://image-optimizer-reg.production.sephora-asia.net/images/product_images/zoom_1_Product_182826-Dior-Hypnotic-Poison-Eau-De-Toilette-100ml_b8d2e2ad2e50d6036f6d600a20bda689862016ab_1555309247.png",
-    "sourceUrl": "https://www.sephora.com.au/products/dior-hypnotic-poison-eau-de-toilette",
-    "localImage": "/images/parfums/dior-hypnotic-poison-100ml-eau-de-toilette.png",
-    "status": "validated",
-    "products": [
-      {
-        "index": 12,
-        "nom": "Dior Hypnotic Poison 100ml Eau De Toilette",
-        "type": "standard",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "dolce gabbana the one",
-    "representativeName": "Dolce & Gabbana The One 75ml Eau De Parfum",
-    "searchQuery": "Dolce & Gabbana The One 75ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cosmechic.fr/36663-large_default/eau-de-parfum-intense-the-one-gold-75-ml.jpg",
-    "sourceUrl": "",
-    "localImage": "/images/parfums/dolce-and-gabbana-the-one-75ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 13,
-        "nom": "Dolce & Gabbana The One 75ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "elizabeth arden 5th avenue",
-    "representativeName": "Elizabeth Arden 5th Avenue 125ml Eau De Parfum",
-    "searchQuery": "Elizabeth Arden 5th Avenue 125ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://i.notino.com/view/elizabeth-arden/85805390600_02-o__28.jpg",
-    "sourceUrl": "https://www.notino.co.uk/elizabeth-arden/5th-avenue-eau-de-parfum-for-women/",
-    "localImage": "/images/parfums/elizabeth-arden-5th-avenue-125ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 18,
-        "nom": "Elizabeth Arden 5th Avenue 125ml Eau De Parfum + Lait Corps 100ml",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "essential parfums the musc",
-    "representativeName": "Essential Parfums The Musc 100ml Eau De Parfum",
-    "searchQuery": "Essential Parfums The Musc 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://www.bloomingcorner.gr/wp-content/uploads/2024/11/essentialparfumsthemuscedp100ml.jpg",
-    "sourceUrl": "https://www.bloomingcorner.gr/shop/%CE%B1%CF%81%CF%8E%CE%BC%CE%B1%CF%84%CE%B1/unisex-%CE%B1%CF%81%CF%8E%CE%BC%CE%B1%CF%84%CE%B1/essential-parfums-the-musc-eau-de-parfum-100-ml/",
-    "localImage": "/images/parfums/essential-parfums-the-musc-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 19,
-        "nom": "Essential Parfums The Musc 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "etat libre d orange experimentum crucis",
-    "representativeName": "État Libre D'orange Experimentum Crucis 100ml Eau De Parfum ( Format Testeur )",
-    "searchQuery": "État Libre D'orange Experimentum Crucis 100ml Eau De Parfum ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_lq/etat-libre-dorange/3760168592249_01-o/experimentum-crucis___220711.jpg",
-    "sourceUrl": "https://www.notino.be/etat-libre-dorange/experimentum-crucis-eau-de-parfum-mixte/",
-    "localImage": "/images/parfums/etat-libre-d-orange-experimentum-crucis-100ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 20,
-        "nom": "État Libre D'orange Experimentum Crucis 100ml Eau De Parfum ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "ex nihilo cuir celeste",
-    "representativeName": "Ex Nihilo Cuir Céleste 100ml Eau De Parfum",
-    "searchQuery": "Ex Nihilo Cuir Céleste 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.50755.jpg",
-    "sourceUrl": "https://www.fragrantica.de/Parfum/Ex-Nihilo/Cuir-Celeste-Par-Mathieu-Cesar-50755.html",
-    "localImage": "/images/parfums/ex-nihilo-cuir-celeste-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 21,
-        "nom": "Ex Nihilo Cuir Céleste 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "ex nihilo vetiver moloko",
-    "representativeName": "Ex Nihilo Vetiver Moloko 50ml Eau De Parfum",
-    "searchQuery": "Ex Nihilo Vetiver Moloko 50ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://mazzolari.com/cdn/shop/files/3770004085057.jpg?v=1696603476&width=1500",
-    "sourceUrl": "https://mazzolari.com/en/products/vetiver-moloko",
-    "localImage": "/images/parfums/ex-nihilo-vetiver-moloko-50ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 22,
-        "nom": "Ex Nihilo Vetiver Moloko 50ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "ex nihilo viper green",
-    "representativeName": "Ex Nihilo Viper Green 50ml Eau De Parfum",
-    "searchQuery": "Ex Nihilo Viper Green 50ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://isolee.com/9053-large_default/viper-green-50ml.jpg",
-    "sourceUrl": "https://isolee.com/en/ex-nihilo/viper-green-50ml",
-    "localImage": "/images/parfums/ex-nihilo-viper-green-50ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 23,
-        "nom": "Ex Nihilo Viper Green 50ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "givenchy ange ou demon le secret",
-    "representativeName": "Givenchy Ange Ou Démon Le Secret 100ml Eau De Parfum",
-    "searchQuery": "Givenchy Ange Ou Démon Le Secret 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_lq/givenchy/3274870373268_02/ange-ou-demon___220712.jpg",
-    "sourceUrl": "",
-    "localImage": "/images/parfums/givenchy-ange-ou-demon-le-secret-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 24,
-        "nom": "Givenchy Ange Ou Démon Le Secret 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "givenchy l interdit rouge",
-    "representativeName": "Givenchy L'interdit Rouge 80ml Eau De Parfum",
-    "searchQuery": "Givenchy L'interdit Rouge 80ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://marionnaud.ma/cdn/shop/products/Captured_ecran2022-11-28a11.29.03_400x.png?v=1669631418",
-    "sourceUrl": "https://marionnaud.ma/products/givenchy-linterdit-edp-rouge",
-    "localImage": "/images/parfums/givenchy-l-interdit-rouge-80ml-eau-de-parfum.png",
+    "groupKey": "reminiscence lady rem",
+    "representativeName": "Reminiscence Lady Rem 100ml Eau De Parfum",
+    "searchQuery": "Reminiscence Lady Rem 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://fimgs.net/photogram/p1200/cj/ra/NNUdbKyKbhf2FSPA.jpg",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Reminiscence/Rem-Eau-de-Parfum-30789.html",
+    "localImage": "/images/parfums/reminiscence-lady-rem-100ml-eau-de-parfum.jpg",
     "status": "validated",
     "products": [
       {
         "index": 25,
-        "nom": "Givenchy L'interdit Rouge 80ml Eau De Parfum",
+        "nom": "Reminiscence Lady Rem 100ml Eau De Parfum",
+        "type": "standard",
+        "genre": "Femme"
+      },
+      {
+        "index": 26,
+        "nom": "Reminiscence Lady Rem 60ml Eau De Parfum",
         "type": "standard",
         "genre": "Femme"
       }
     ]
   },
   {
-    "groupKey": "gucci intense oud",
-    "representativeName": "Gucci Intense Oud 90ml Eau De Parfum",
-    "searchQuery": "Gucci Intense Oud 90ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://fimgs.net/photogram/p1200/ti/q4/MKNImaguNa4TmnRa.jpg",
-    "sourceUrl": "https://www.fragrantica.jp/perfume/Gucci/Intense-Oud-32743.html",
-    "localImage": "/images/parfums/gucci-intense-oud-90ml-eau-de-parfum.jpg",
+    "groupKey": "armani my way",
+    "representativeName": "Armani My Way 90ml Eau De Parfum",
+    "searchQuery": "Armani My Way 90ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/armani/3614272907676_02-o/my-way___220713.jpg",
+    "sourceUrl": "https://www.notino.ie/armani/my-way-eau-de-parfum-refillable-for-women-818882/",
+    "localImage": "/images/parfums/armani-my-way-90ml-eau-de-parfum.webp",
     "status": "validated",
     "products": [
       {
-        "index": 26,
-        "nom": "Gucci Intense Oud 90ml Eau De Parfum",
+        "index": 0,
+        "nom": "Armani My Way 90ml Eau De Parfum + Lait 50ml + Miniature 15ml",
+        "type": "coffret",
+        "genre": "Femme"
+      }
+    ]
+  },
+  {
+    "groupKey": "azzaro wanted",
+    "representativeName": "Azzaro Wanted 100ml Eau De Parfum",
+    "searchQuery": "Azzaro Wanted 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://img.parisgalleryme.com/media/catalog/product/m/j/mj8dfy8jdms4e6sbus77gqnjqas47ul6ltwaklyf_2.jpg",
+    "sourceUrl": "https://www.parisgalleryme.com/en/product/azzaro-wanted-eau-de-parfum-100ml-p-2000008378734",
+    "localImage": "/images/parfums/azzaro-wanted-100ml-eau-de-parfum.avif",
+    "status": "validated",
+    "products": [
+      {
+        "index": 1,
+        "nom": "Azzaro Wanted 100ml Eau De Parfum",
+        "type": "standard",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "boucheron quatre",
+    "representativeName": "Boucheron Quatre 100ml Eau De Parfum",
+    "searchQuery": "Boucheron Quatre 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://i.notino.com/view/boucheron/bchquaw_aedp10_02__6.jpg",
+    "sourceUrl": "https://www.notino.fr/boucheron/quatre-eau-de-parfum-pour-femme/",
+    "localImage": "/images/parfums/boucheron-quatre-100ml-eau-de-parfum.jpg",
+    "status": "validated",
+    "products": [
+      {
+        "index": 2,
+        "nom": "Boucheron Quatre 100ml Eau De Parfum",
         "type": "standard",
         "genre": "Femme"
       }
     ]
   },
   {
-    "groupKey": "guerlain aqua allegoria mandarine basilic",
-    "representativeName": "Guerlain Aqua Allegoria Mandarine Basilic 125ml Eau De Toilette ( Format Testeur )",
-    "searchQuery": "Guerlain Aqua Allegoria Mandarine Basilic 125ml Eau De Toilette ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_lq/guerlain/3346470106130xx_01/guerlain-aqua-allegoria-mandarine-basilic-eau-de-toilette-unisex___15.jpg",
-    "sourceUrl": "https://www.notino.co.uk/guerlain/aqua-allegoria-mandarine-basilic-eau-de-toilette-unisex/",
-    "localImage": "/images/parfums/guerlain-aqua-allegoria-mandarine-basilic-125ml-eau-de-toilette-format-testeur.jpg",
+    "groupKey": "bvlgari man glacial essence",
+    "representativeName": "Bvlgari Man Glacial Essence 100ml Eau De Parfum",
+    "searchQuery": "Bvlgari Man Glacial Essence 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/bulgari/783320423840_02/bvlgari-man-glacial-essence___250908.jpg",
+    "sourceUrl": "https://www.notino.co.uk/bvlgari/man-glacial-essence-eau-de-parfum-refillable-for-men/",
+    "localImage": "/images/parfums/bvlgari-man-glacial-essence-100ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 3,
+        "nom": "Bvlgari Man Glacial Essence 100ml Eau De Parfum + Miniature 15ml",
+        "type": "coffret",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "bvlgari man in black",
+    "representativeName": "Bvlgari Man In Black 100ml Eau De Parfum",
+    "searchQuery": "Bvlgari Man In Black 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://cdn.habitium.com/8001991/parfum-homme-eau-de-parfum-bvlgari-man-in-black-60-ml-flacon-noir-details-or-rose-vaporisateur-bvlgari.jpg?sto=true&width=240",
+    "sourceUrl": "https://habitium.com/fr/parfums/1619199-parfum-homme-eau-de-parfum-bvlgari-man-in-black-60-ml-flacon-noir-details-or-rose-vaporisateur-bvlgari.html",
+    "localImage": "/images/parfums/bvlgari-man-in-black-100ml-eau-de-parfum.avif",
+    "status": "validated",
+    "products": [
+      {
+        "index": 4,
+        "nom": "Bvlgari Man In Black 100ml Eau De Parfum + Miniature 15ml",
+        "type": "coffret",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "bvlgari man rain essence",
+    "representativeName": "Bvlgari Man Rain Essence 100ml Eau De Parfum",
+    "searchQuery": "Bvlgari Man Rain Essence 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://fimgs.net/himg/o.9QAmWPBjAmn.jpg",
+    "sourceUrl": "https://www.fragrantica.es/noticia/Bvlgari-Man-Rain-Essence-6452.html",
+    "localImage": "/images/parfums/bvlgari-man-rain-essence-100ml-eau-de-parfum.jpg",
+    "status": "validated",
+    "products": [
+      {
+        "index": 5,
+        "nom": "Bvlgari Man Rain Essence 100ml Eau De Parfum + Miniature 15ml",
+        "type": "coffret",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "bvlgari rose goldea blossom delight",
+    "representativeName": "Bvlgari Rose Goldea Blossom Delight 75ml Eau De Parfum",
+    "searchQuery": "Bvlgari Rose Goldea Blossom Delight 75ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://media.parfumo.com/perfume_imagery/48/486ea9-rose-goldea-blossom-delight-eau-de-toilette-bvlgari_1200.jpg",
+    "sourceUrl": "https://www.parfumo.de/Parfums/Bvlgari/rose-goldea-blossom-delight-eau-de-toilette",
+    "localImage": "/images/parfums/bvlgari-rose-goldea-blossom-delight-75ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 6,
+        "nom": "Bvlgari Rose Goldea Blossom Delight 75ml Eau De Parfum + Miniature 15ml",
+        "type": "coffret",
+        "genre": "Femme"
+      }
+    ]
+  },
+  {
+    "groupKey": "cartier eau de cartier",
+    "representativeName": "Cartier Eau De Cartier 30ml Eau De Toilette",
+    "searchQuery": "Cartier Eau De Cartier 30ml Eau De Toilette perfume bottle",
+    "imageUrl": "https://fraguru.com/photogram/p1200/pg/hw/srVBlTcNZqEgnCKB.jpg",
+    "sourceUrl": "https://www.fragranticarabia.com/perfumes/Cartier/Eau-de-Cartier-309.html",
+    "localImage": "/images/parfums/cartier-eau-de-cartier-30ml-eau-de-toilette.jpg",
+    "status": "validated",
+    "products": [
+      {
+        "index": 7,
+        "nom": "Cartier Eau De Cartier 30ml Eau De Toilette (Format Testeur)",
+        "type": "testeur",
+        "genre": "Mixte"
+      }
+    ]
+  },
+  {
+    "groupKey": "cartier so pretty",
+    "representativeName": "Cartier So Pretty 30ml Eau De Parfum",
+    "searchQuery": "Cartier So Pretty 30ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://i.etsystatic.com/64981579/r/il/af005d/8215006182/il_fullxfull.8215006182_p9qt.jpg",
+    "sourceUrl": "",
+    "localImage": "/images/parfums/cartier-so-pretty-30ml-eau-de-parfum.avif",
+    "status": "validated",
+    "products": [
+      {
+        "index": 8,
+        "nom": "Cartier So Pretty 30ml Eau De Parfum (Format Testeur)",
+        "type": "testeur",
+        "genre": "Femme"
+      }
+    ]
+  },
+  {
+    "groupKey": "chloe love story",
+    "representativeName": "Chloé Love Story 75ml Eau De Parfum",
+    "searchQuery": "Chloé Love Story 75ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://www.sephora.com/productimages/sku/s1659390-main-zoom.jpg",
+    "sourceUrl": "https://security.christof-binder.de/chloe-lovestory-love-story-eau-de-parfum/",
+    "localImage": "/images/parfums/chloe-love-story-75ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 9,
+        "nom": "Chloé Love Story 75ml Eau De Parfum",
+        "type": "standard",
+        "genre": "Femme"
+      }
+    ]
+  },
+  {
+    "groupKey": "chopard tobacco malaki",
+    "representativeName": "Chopard Tobacco Malaki 80ml Eau De Parfum",
+    "searchQuery": "Chopard Tobacco Malaki 80ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://www.parfumdo.com/80622-thickbox_default/malaki-black-incense-eau-de-parfum-vaporisateur.jpg",
+    "sourceUrl": "",
+    "localImage": "/images/parfums/chopard-tobacco-malaki-80ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 10,
+        "nom": "Chopard Tobacco Malaki 80ml Eau De Parfum",
+        "type": "standard",
+        "genre": "Mixte"
+      }
+    ]
+  },
+  {
+    "groupKey": "dior prive sakura",
+    "representativeName": "Dior Privé Sakura 125ml Eau De Parfum",
+    "searchQuery": "Dior Privé Sakura 125ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://fragrance-dz.com/wp-content/uploads/2024/06/pixelup_1719595620314.jpg",
+    "sourceUrl": "https://fragrance-dz.com/product/dior-sakura-eau-de-parfum-125ml/",
+    "localImage": "/images/parfums/dior-prive-sakura-125ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 11,
+        "nom": "Dior Privé Sakura 125ml Eau De Parfum (Format Testeur)",
+        "type": "testeur",
+        "genre": "Mixte"
+      }
+    ]
+  },
+  {
+    "groupKey": "elie saab le",
+    "representativeName": "Elie Saab Le Parfum 90ml Eau De Parfum",
+    "searchQuery": "Elie Saab Le Parfum 90ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://www.secretsales.com/cdn-cgi/image/fit=contain,format=auto/https://media.secretsales.com/catalog/product/1/e/1e07856ffc674c979577f47f16db29f0.png",
+    "sourceUrl": "https://www.secretsales.com/6345260be63fa-elie-saab-elie-saab-le-parfum-eau-de-parfum-90ml/",
+    "localImage": "/images/parfums/elie-saab-le-parfum-90ml-eau-de-parfum.avif",
+    "status": "validated",
+    "products": [
+      {
+        "index": 12,
+        "nom": "Elie Saab Le Parfum 90ml Eau De Parfum (Format Testeur)",
+        "type": "testeur",
+        "genre": "Femme"
+      }
+    ]
+  },
+  {
+    "groupKey": "francesco smalto full choke",
+    "representativeName": "Francesco Smalto Full Choke 50ml Eau De Toilette",
+    "searchQuery": "Francesco Smalto Full Choke 50ml Eau De Toilette perfume bottle",
+    "imageUrl": "https://media.parfumo.com/perfume_imagery/b9/b9b67b-fullchoke-eau-de-toilette-francesco-smalto_1200.jpg",
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Francesco_Smalto/FullChoke_Eau_de_Toilette",
+    "localImage": "/images/parfums/francesco-smalto-full-choke-50ml-eau-de-toilette.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 13,
+        "nom": "Francesco Smalto Full Choke 50ml Eau De Toilette (Format Testeur)",
+        "type": "testeur",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "hermes collection hermessence epices marines",
+    "representativeName": "Hermes Collection Hermessence Épices Marines 100ml Eau De Toilette (Format Testeur /Sans Bouchon)",
+    "searchQuery": "Hermes Collection Hermessence Épices Marines 100ml Eau De Toilette (Format Testeur /Sans Bouchon) perfume bottle",
+    "imageUrl": "https://media.vogue.fr/photos/5c2f7e8577c36a3cd594841d/master/w_2048%2Cc_limit/hermessence___epice_marine_671367294.jpg",
+    "sourceUrl": "",
+    "localImage": "/images/parfums/hermes-collection-hermessence-epices-marines-100ml-eau-de-toilette-format-testeur-sans-bouchon.jpg",
+    "status": "validated",
+    "products": [
+      {
+        "index": 14,
+        "nom": "Hermes Collection Hermessence Épices Marines 100ml Eau De Toilette (Format Testeur /Sans Bouchon)",
+        "type": "testeur",
+        "genre": "Mixte"
+      }
+    ]
+  },
+  {
+    "groupKey": "hugo boss the scent",
+    "representativeName": "Hugo Boss The Scent 100ml Eau De Toilette",
+    "searchQuery": "Hugo Boss The Scent 100ml Eau De Toilette perfume bottle",
+    "imageUrl": "https://www.parfumdo.com/96131-thickbox_default/boss-the-scent-eau-de-toilette-vaporisateur.jpg",
+    "sourceUrl": "",
+    "localImage": "/images/parfums/hugo-boss-the-scent-100ml-eau-de-toilette.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 15,
+        "nom": "Hugo Boss The Scent 100ml Eau De Toilette + Déodorant 75ml",
+        "type": "coffret",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "lancome la vie est belle vanille nude",
+    "representativeName": "Lancome La Vie Est Belle Vanille Nude 100ml Eau De Parfum",
+    "searchQuery": "Lancome La Vie Est Belle Vanille Nude 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://images2.lojasparaguai.com.br/produtos/lojas/shopping-china/500/perfume-lancome-la-vie-est-belle-eau-de-parfum-100ml.webp",
+    "sourceUrl": "https://www.lojasparaguai.com.br/lojas-no-paraguai/shopping-china/perfume-lancome-la-vie-est-belle-eau-de-parfum-100ml_10973876",
+    "localImage": "/images/parfums/lancome-la-vie-est-belle-vanille-nude-100ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 16,
+        "nom": "Lancome La Vie Est Belle Vanille Nude 100ml Eau De Parfum (Format Testeur)",
+        "type": "testeur",
+        "genre": "Femme"
+      }
+    ]
+  },
+  {
+    "groupKey": "maison francis kurkdjian baccarat rouge",
+    "representativeName": "Maison Francis Kurkdjian Baccarat Rouge 200ml Eau De Parfum",
+    "searchQuery": "Maison Francis Kurkdjian Baccarat Rouge 200ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://cdn.flaconi.de/media/catalog/original/m/a/maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-70-ml-3700559603116.jpg",
+    "sourceUrl": "https://www.flaconi.de/parfum/maison-francis-kurkdjian/baccarat-rouge-540/maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum.html",
+    "localImage": "/images/parfums/maison-francis-kurkdjian-baccarat-rouge-200ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 17,
+        "nom": "Maison Francis Kurkdjian Baccarat Rouge 200ml Eau De Parfum",
+        "type": "standard",
+        "genre": "Mixte"
+      }
+    ]
+  },
+  {
+    "groupKey": "maison francis kurkdjian oud",
+    "representativeName": "Maison Francis Kurkdjian Oud 70ml Eau De Parfum",
+    "searchQuery": "Maison Francis Kurkdjian Oud 70ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://cdn.clothbase.com/uploads/c0659e01-e0c8-4655-98db-d05d65741eb5/image.jpg",
+    "sourceUrl": "https://clothbase.com/items/5ec0a441_maison-francis-kurkdjian-oud-silk-mood-eau-de-parfum-70ml-colorless_maison-francis-kurkdjian",
+    "localImage": "/images/parfums/maison-francis-kurkdjian-oud-70ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 18,
+        "nom": "Maison Francis Kurkdjian Oud 70ml Eau De Parfum (Format Testeur) (Sans Bouchon)",
+        "type": "testeur",
+        "genre": "Mixte"
+      }
+    ]
+  },
+  {
+    "groupKey": "maissa cataliya",
+    "representativeName": "Maissa Cataliya 200ml Eau De Parfum",
+    "searchQuery": "Maissa Cataliya 200ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://pinupparfum.fr/2297-large_default/maison-maissa-cataliya-eau-de-parfum.jpg",
+    "sourceUrl": "",
+    "localImage": "/images/parfums/maissa-cataliya-200ml-eau-de-parfum.png",
+    "status": "validated",
+    "products": [
+      {
+        "index": 19,
+        "nom": "Maissa Cataliya 200ml Eau De Parfum",
+        "type": "standard",
+        "genre": "Mixte"
+      }
+    ]
+  },
+  {
+    "groupKey": "maissa toscane soleil de portofino",
+    "representativeName": "Maissa Toscane Soleil De Portofino 100ml Eau De Parfum",
+    "searchQuery": "Maissa Toscane Soleil De Portofino 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://flora-parfums.com/wp-content/uploads/2021/12/9935-Soleil-de-Portofino-600x600.jpg",
+    "sourceUrl": "",
+    "localImage": "/images/parfums/maissa-toscane-soleil-de-portofino-100ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 20,
+        "nom": "Maissa Toscane Soleil De Portofino 100ml Eau De Parfum + Huile 15ml + Pochette En Cuir Marron",
+        "type": "coffret",
+        "genre": "Mixte"
+      }
+    ]
+  },
+  {
+    "groupKey": "mauboussin star",
+    "representativeName": "Mauboussin Star 100ml Eau De Parfum",
+    "searchQuery": "Mauboussin Star 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/mauboussin/3760048799003_02-o/mauboussin-star-for-men-eau-de-parfum-for-men___240605.jpg",
+    "sourceUrl": "https://www.notino.co.uk/mauboussin/star-for-men-eau-de-parfum-for-men/",
+    "localImage": "/images/parfums/mauboussin-star-100ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 21,
+        "nom": "Mauboussin Star 100ml Eau De Parfum + Miniature 20ml",
+        "type": "coffret",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "nina ricci nina rouge crush",
+    "representativeName": "Nina Ricci Nina Rouge Crush 80ml Eau De Parfum",
+    "searchQuery": "Nina Ricci Nina Rouge Crush 80ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://media.parfumo.com/perfumes/79/79ddf0_nina-rouge-crush-nina-ricci_1200.jpg?width=720&aspect_ratio=1:1",
+    "sourceUrl": "https://www.parfumo.de/Parfums/Nina_Ricci/nina-rouge-crush",
+    "localImage": "/images/parfums/nina-ricci-nina-rouge-crush-80ml-eau-de-parfum.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 22,
+        "nom": "Nina Ricci Nina Rouge Crush 80ml Eau De Parfum",
+        "type": "standard",
+        "genre": "Femme"
+      }
+    ]
+  },
+  {
+    "groupKey": "paco rabanne invictus",
+    "representativeName": "Paco Rabanne Invictus 100ml Eau De Toilette",
+    "searchQuery": "Paco Rabanne Invictus 100ml Eau De Toilette perfume bottle",
+    "imageUrl": "https://i.notino.com/view/paco-rabanne/3349668524969_02-o__21.jpg",
+    "sourceUrl": "https://www.notino.fr/paco-rabanne/invictus-eau-de-toilette-pour-homme/",
+    "localImage": "/images/parfums/paco-rabanne-invictus-100ml-eau-de-toilette.webp",
+    "status": "validated",
+    "products": [
+      {
+        "index": 23,
+        "nom": "Paco Rabanne Invictus 100ml Eau De Toilette + Déodorant 150ml + Miniature 10ml",
+        "type": "coffret",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "parfums de marly castley",
+    "representativeName": "Parfums De Marly Castley 125ml Eau De Parfum",
+    "searchQuery": "Parfums De Marly Castley 125ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://fimgs.net/mdimg/secundar/fit.130878.jpg",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Parfums-de-Marly/Castley-104991.html",
+    "localImage": "/images/parfums/parfums-de-marly-castley-125ml-eau-de-parfum.jpg",
+    "status": "validated",
+    "products": [
+      {
+        "index": 24,
+        "nom": "Parfums De Marly Castley 125ml Eau De Parfum (Format Testeur)",
+        "type": "testeur",
+        "genre": "Homme"
+      }
+    ]
+  },
+  {
+    "groupKey": "rosendo mateu n 7",
+    "representativeName": "Rosendo Mateu N°7 100ml Eau De Parfum",
+    "searchQuery": "Rosendo Mateu N°7 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://parigallery.com/cdn/shop/files/rosendo-mateu-no-7-eau-de-parfum-100ml-packaging.png?v=1689768455&width=1024",
+    "sourceUrl": "https://parigallery.com/products/rosendo-mateu-no-7-eau-de-parfum-100ml",
+    "localImage": "/images/parfums/rosendo-mateu-n-7-100ml-eau-de-parfum.avif",
     "status": "validated",
     "products": [
       {
         "index": 27,
-        "nom": "Guerlain Aqua Allegoria Mandarine Basilic 125ml Eau De Toilette ( Format Testeur )",
-        "type": "testeur",
+        "nom": "Rosendo Mateu N°7 100ml Eau De Parfum",
+        "type": "standard",
         "genre": "Mixte"
       }
     ]
   },
   {
-    "groupKey": "guerlain aqua allegoria nerolia vetiver",
-    "representativeName": "Guerlain Aqua Allegoria Nerolia Vetiver 125ml Eau De Toilette",
-    "searchQuery": "Guerlain Aqua Allegoria Nerolia Vetiver 125ml Eau De Toilette perfume bottle",
-    "imageUrl": "https://ideaprofumi.it/47342-thickbox_default/guerlain-aqua-allegoria-nerolia-vetiver-eau-de-toilette-125-ml-unisex.jpg",
-    "sourceUrl": "https://ideaprofumi.it/en/perfumes/39406-guerlain-aqua-allegoria-nerolia-vetiver-eau-de-toilette-125-ml-unisex-3346470144132.html",
-    "localImage": "/images/parfums/guerlain-aqua-allegoria-nerolia-vetiver-125ml-eau-de-toilette.jpg",
+    "groupKey": "rosendo mateu n 9",
+    "representativeName": "Rosendo Mateu N°9 100ml Eau De Parfum",
+    "searchQuery": "Rosendo Mateu N°9 100ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://fimgs.net/mdimg/secundar/o.132525.jpg",
+    "sourceUrl": "https://www.fragrantica.de/Parfum/Rosendo-Mateu-Olfactive-Expressions/Rosendo-Mateu-No-9-Wood-Osmanthus-Vanilla-106293.html",
+    "localImage": "/images/parfums/rosendo-mateu-n-9-100ml-eau-de-parfum.jpg",
     "status": "validated",
     "products": [
       {
         "index": 28,
-        "nom": "Guerlain Aqua Allegoria Nerolia Vetiver 125ml Eau De Toilette",
+        "nom": "Rosendo Mateu N°9 100ml Eau De Parfum",
         "type": "standard",
         "genre": "Mixte"
       }
     ]
   },
   {
-    "groupKey": "guerlain shalimar",
-    "representativeName": "Guerlain Shalimar 50ml Eau De Parfum",
-    "searchQuery": "Guerlain Shalimar 50ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://e7.pngegg.com/pngimages/452/928/png-clipart-perfume-guerlain-shalimar-eau-de-parfum-spray-guerlain-womens-shalimar-souffle-edp-most-unique-perfume-bottles-distilled-beverage-cosmetics.png",
-    "sourceUrl": "https://www.pngegg.com/fr/png-wdmas",
-    "localImage": "/images/parfums/guerlain-shalimar-50ml-eau-de-parfum.png",
+    "groupKey": "yves saint laurent blouse impertinent rose",
+    "representativeName": "Yves Saint Laurent Blouse Impertinent Rose 125ml Eau De Parfum",
+    "searchQuery": "Yves Saint Laurent Blouse Impertinent Rose 125ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://fimgs.net/mdimg/perfume/375x500.104943.jpg",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Blouse-Impertinent-Rose-104943.html",
+    "localImage": "/images/parfums/yves-saint-laurent-blouse-impertinent-rose-125ml-eau-de-parfum.jpg",
     "status": "validated",
     "products": [
       {
         "index": 29,
-        "nom": "Guerlain Shalimar 50ml Eau De Parfum + Lait Corps + Mini",
-        "type": "coffret",
-        "genre": "Femme"
+        "nom": "Yves Saint Laurent Blouse Impertinent Rose 125ml Eau De Parfum",
+        "type": "standard",
+        "genre": "Mixte"
       }
     ]
   },
   {
-    "groupKey": "guess 1981",
-    "representativeName": "Guess 1981 100ml Eau De Toilette",
-    "searchQuery": "Guess 1981 100ml Eau De Toilette perfume bottle",
-    "imageUrl": "https://frenchfragrance.com/images/detailed/23/guess_1981_for_women_for_women_eau_de_toilette_100ml1.jpg",
-    "sourceUrl": "https://frenchfragrance.com/perfumes/guess-1981-for-women-eau-de-toilette-100ml/",
-    "localImage": "",
+    "groupKey": "yves saint laurent capeline",
+    "representativeName": "Yves Saint Laurent Capeline 125ml Eau De Parfum",
+    "searchQuery": "Yves Saint Laurent Capeline 125ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://fimgs.net/mdimg/perfume/social.60081.jpg",
+    "sourceUrl": "https://www.fragrantica.fr/parfum/Yves-Saint-Laurent/Capeline-60081.html",
+    "localImage": "/images/parfums/yves-saint-laurent-capeline-125ml-eau-de-parfum.jpg",
     "status": "validated",
     "products": [
       {
         "index": 30,
-        "nom": "Guess 1981 100ml Eau De Toilette",
-        "type": "standard",
-        "genre": "Femme"
+        "nom": "Yves Saint Laurent Capeline 125ml Eau De Parfum (Format Testeur)",
+        "type": "testeur",
+        "genre": "Mixte"
       }
-    ],
-    "forceDownload": true,
-    "downloadError": "HTTP 403"
+    ]
   },
   {
-    "groupKey": "hermes collection hermessence osmanthe yunnan",
-    "representativeName": "Hermès Collection Hermessence Osmanthe Yunnan 100ml Eau De Toilette ( format testeur )",
-    "searchQuery": "Hermès Collection Hermessence Osmanthe Yunnan 100ml Eau De Toilette ( format testeur ) perfume bottle",
-    "imageUrl": "https://fimgs.net/mdimg/secundar/o.10673.jpg",
-    "sourceUrl": "https://www.fragrantica.com/perfume/Hermes/Hermessence-Osmanthe-Yunnan-2674.html",
-    "localImage": "/images/parfums/hermes-collection-hermessence-osmanthe-yunnan-100ml-eau-de-toilette-format-testeur.jpg",
+    "groupKey": "yves saint laurent lavalliere",
+    "representativeName": "Yves Saint Laurent Lavallière 125ml Eau De Parfum",
+    "searchQuery": "Yves Saint Laurent Lavallière 125ml Eau De Parfum perfume bottle",
+    "imageUrl": "https://fraguru.com/mdimg/perfume/social.76844.jpg",
+    "sourceUrl": "https://www.fragrantica.de/Parfum/Yves-Saint-Laurent/Lavalliere-76844.html",
+    "localImage": "/images/parfums/yves-saint-laurent-lavalliere-125ml-eau-de-parfum.jpg",
     "status": "validated",
     "products": [
       {
         "index": 31,
-        "nom": "Hermès Collection Hermessence Osmanthe Yunnan 100ml Eau De Toilette ( format testeur )",
-        "type": "testeur",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "hugo boss the scent for her intense",
-    "representativeName": "Hugo Boss The Scent For Her 50ml Eau De Parfum Intense",
-    "searchQuery": "Hugo Boss The Scent For Her 50ml Eau De Parfum Intense perfume bottle",
-    "imageUrl": "https://fimgs.net/images/secundar/o.48391.jpg",
-    "sourceUrl": "https://www.fragrantica.com/perfume/Hugo-Boss/Boss-The-Scent-For-Her-Intense-45397.html",
-    "localImage": "/images/parfums/hugo-boss-the-scent-for-her-50ml-eau-de-parfum-intense.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 32,
-        "nom": "Hugo Boss The Scent For Her 50ml Eau De Parfum Intense",
-        "type": "standard",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "issey miyake l eau d issey",
-    "representativeName": "Issey Miyake L'eau D'issey 100ml Eau De Toilette ( format testeur )",
-    "searchQuery": "Issey Miyake L'eau D'issey 100ml Eau De Toilette ( format testeur ) perfume bottle",
-    "imageUrl": "https://i1.perfumesclub.com/grande/23912-3.jpg",
-    "sourceUrl": "",
-    "localImage": "/images/parfums/issey-miyake-l-eau-d-issey-100ml-eau-de-toilette-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 33,
-        "nom": "Issey Miyake L'eau D'issey 100ml Eau De Toilette ( format testeur )",
-        "type": "testeur",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "jean couturier collection aromatique patchouli",
-    "representativeName": "Jean Couturier Collection Aromatique Patchouli 100ml Eau De Parfum",
-    "searchQuery": "Jean Couturier Collection Aromatique Patchouli 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://media.parfumo.com/perfume_social/7d/7d7699-patchouli-jean-couturier_1200.jpg?format=jpg&quality=90",
-    "sourceUrl": "https://www.parfumo.de/Parfums/Jean_Couturier/patchouli",
-    "localImage": "/images/parfums/jean-couturier-collection-aromatique-patchouli-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 34,
-        "nom": "Jean Couturier Collection Aromatique Patchouli 100ml Eau De Parfum",
+        "nom": "Yves Saint Laurent Lavallière 125ml Eau De Parfum",
         "type": "standard",
         "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "jean paul gaultier la belle flower new",
-    "representativeName": "Jean Paul Gaultier La Belle Flower 100ml Eau De Parfum ( Format Testeur ) New",
-    "searchQuery": "Jean Paul Gaultier La Belle Flower 100ml Eau De Parfum ( Format Testeur ) New perfume bottle",
-    "imageUrl": "https://image-optimizer-reg.production.sephora-asia.net/images/product_images/closeup_1_Product_8435415102483-J-P-GAULTIER-La-Belle-Eau-De-Parfum-_c8cd2f02d94c5794637086aa5ea67538e51be6a2_1742472129.png",
-    "sourceUrl": "https://www.sephora.my/products/jean-paul-gaultier-la-belle-eau-de-parfum-flower-limited-edition",
-    "localImage": "/images/parfums/jean-paul-gaultier-la-belle-flower-100ml-eau-de-parfum-format-testeur-new.png",
-    "status": "validated",
-    "products": [
-      {
-        "index": 35,
-        "nom": "Jean Paul Gaultier La Belle Flower 100ml Eau De Parfum ( Format Testeur ) New",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "jean paul gaultier la belle rosea",
-    "representativeName": "Jean Paul Gaultier La Belle Rosea 100ml Eau De Parfum ( Format Testeur )",
-    "searchQuery": "Jean Paul Gaultier La Belle Rosea 100ml Eau De Parfum ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://fimgs.net/mdimg/perfume/o.122214.jpg",
-    "sourceUrl": "https://www.fragrantica.ro/parfum/Jean-Paul-Gaultier/La-Belle-Rosea-122214.html",
-    "localImage": "/images/parfums/jean-paul-gaultier-la-belle-rosea-100ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 36,
-        "nom": "Jean Paul Gaultier La Belle Rosea 100ml Eau De Parfum ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "jean paul gaultier le male elixir",
-    "representativeName": "Jean Paul Gaultier Le Mâle Elixir 75ml Parfum",
-    "searchQuery": "Jean Paul Gaultier Le Mâle Elixir 75ml Parfum perfume bottle",
-    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/375x500.81642.2x.jpg",
-    "sourceUrl": "https://www.fragrantica.fr/parfum/Jean-Paul-Gaultier/Le-Male-Elixir-81642.html",
-    "localImage": "/images/parfums/jean-paul-gaultier-le-male-elixir-75ml-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 37,
-        "nom": "Jean Paul Gaultier Le Mâle Elixir 75ml Parfum + Gel Douche 75ml",
-        "type": "coffret",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "jean paul gaultier scandal le intense",
-    "representativeName": "Jean Paul Gaultier Scandal Le Parfum 100ml Eau De Parfum Intense",
-    "searchQuery": "Jean Paul Gaultier Scandal Le Parfum 100ml Eau De Parfum Intense perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_mq/jean-paul-gaultier/8435415102728_02-o/scandal-pour-homme-intense___250304.jpg",
-    "sourceUrl": "https://www.notino.fr/jean-paul-gaultier/scandal-pour-homme-intense-eau-de-parfum-pour-homme/",
-    "localImage": "/images/parfums/jean-paul-gaultier-scandal-le-parfum-100ml-eau-de-parfum-intense.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 38,
-        "nom": "Jean Paul Gaultier Scandal Le Parfum 100ml Eau De Parfum Intense + Gel Douche 75ml",
-        "type": "coffret",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "kilian angel s share",
-    "representativeName": "Kilian Angel’s Share 50ml Eau De Parfum",
-    "searchQuery": "Kilian Angel’s Share 50ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://media.parfumo.com/perfumes/98/98e964-angels-share-kilian_1200.jpg?width=720&aspect_ratio=1:1",
-    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/angels-share-eau-de-parfum",
-    "localImage": "/images/parfums/kilian-angel-s-share-50ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 39,
-        "nom": "Kilian Angel’s Share 50ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "korloff royal oud intense",
-    "representativeName": "Korloff Royal Oud Intense 88ml Parfum",
-    "searchQuery": "Korloff Royal Oud Intense 88ml Parfum perfume bottle",
-    "imageUrl": "https://essenzi.com/images/detailed/22/korloff_paris_royal_oud_intense_unisex_le_parfum_88ml1.jpg",
-    "sourceUrl": "https://essenzi.com/perfumes/korloff-paris-royal-oud-intense-le-parfum-88ml/",
-    "localImage": "/images/parfums/korloff-royal-oud-intense-88ml-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 40,
-        "nom": "Korloff Royal Oud Intense 88ml Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "lancome la vie est belle cherry new",
-    "representativeName": "Lancome La Vie Est Belle Cherry 100ml Eau De Parfum ( Format Testeur ) New",
-    "searchQuery": "Lancome La Vie Est Belle Cherry 100ml Eau De Parfum ( Format Testeur ) New perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_lq/lancome/3614274169713_02-o/la-vie-est-belle-lelixir___240730.jpg",
-    "sourceUrl": "https://www.notino.co.uk/lancome/la-vie-est-belle-lelixir-eau-de-parfum-for-women/",
-    "localImage": "/images/parfums/lancome-la-vie-est-belle-cherry-100ml-eau-de-parfum-format-testeur-new.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 41,
-        "nom": "Lancome La Vie Est Belle Cherry 100ml Eau De Parfum ( Format Testeur ) New",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "lancome lancome la vie est belle",
-    "representativeName": "Lancome Lancome La Vie Est Belle 100ml Eau De Parfum ( Format Testeur )",
-    "searchQuery": "Lancome Lancome La Vie Est Belle 100ml Eau De Parfum ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://www.myperfumeshop.co.za/wp-content/uploads/2023/07/eau-de-parfum-lancome-la-vie-est-belle-100ml-d7d.jpg",
-    "sourceUrl": "https://www.myperfumeshop.co.za/product/lancome-la-vie-est-belle-100ml-edp-refillable/",
-    "localImage": "/images/parfums/lancome-lancome-la-vie-est-belle-100ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 42,
-        "nom": "Lancome Lancome La Vie Est Belle 100ml Eau De Parfum ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "mancera amber roses",
-    "representativeName": "Mancera Amber & Roses 60ml Eau De Parfum",
-    "searchQuery": "Mancera Amber & Roses 60ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn11.bigcommerce.com/s-5cd76qe6s3/images/stencil/1280x1280/products/15102/13173/MANC190003__29873.1695178185.jpg?c=1",
-    "sourceUrl": "https://www.scentsworld.com/manc190003/",
-    "localImage": "/images/parfums/mancera-amber-and-roses-60ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 43,
-        "nom": "Mancera Amber & Roses 60ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "mancera aoud black candy",
-    "representativeName": "Mancera Aoud Black Candy 60ml Eau De Parfum",
-    "searchQuery": "Mancera Aoud Black Candy 60ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/mancera/2800011356534_02-o/mancera-aoud-black-candy-eau-de-parfum-unisex___230315.jpg",
-    "sourceUrl": "https://www.notino.ch/mancera/aoud-black-candy-eau-de-parfum-unisex/",
-    "localImage": "/images/parfums/mancera-aoud-black-candy-60ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 44,
-        "nom": "Mancera Aoud Black Candy 60ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "mancera instant crush",
-    "representativeName": "Mancera Instant Crush 120ml Eau De Parfum",
-    "searchQuery": "Mancera Instant Crush 120ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/mancera/3760265193134_02-o/instant-crush___211101.jpg",
-    "sourceUrl": "https://www.notino.fr/mancera/instant-crush-eau-de-parfum-mixte/",
-    "localImage": "/images/parfums/mancera-instant-crush-120ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 45,
-        "nom": "Mancera Instant Crush 120ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "mancera roses vanille",
-    "representativeName": "Mancera Roses Vanille 120ml Eau De Parfum",
-    "searchQuery": "Mancera Roses Vanille 120ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://www.ecseer.com/cdn/shop/files/IMG_7793.jpg?v=1769018120&width=1946",
-    "sourceUrl": "https://www.ecseer.com/products/mancera-roses-vanille-eau-de-parfum-120ml-with-box",
-    "localImage": "/images/parfums/mancera-roses-vanille-120ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 46,
-        "nom": "Mancera Roses Vanille 120ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "marc antoine barrois ganymede",
-    "representativeName": "Marc-Antoine Barrois Ganymède 100ml Eau De Parfum ( format testeur )",
-    "searchQuery": "Marc-Antoine Barrois Ganymède 100ml Eau De Parfum ( format testeur ) perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_mq/marc_antoine_barrois/3770006409028_02-o/ganymede___241023.jpg",
-    "sourceUrl": "https://www.notino.ch/marc-antoine-barrois/ganymede-eau-de-parfum-unisex/",
-    "localImage": "/images/parfums/marc-antoine-barrois-ganymede-100ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 47,
-        "nom": "Marc-Antoine Barrois Ganymède 100ml Eau De Parfum ( format testeur )",
-        "type": "testeur",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "marc antoine barrois ganymede extrait",
-    "representativeName": "Marc-Antoine Barrois Ganymède Extrait 50ml Extrait De Parfum ( format testeur )",
-    "searchQuery": "Marc-Antoine Barrois Ganymède Extrait 50ml Extrait De Parfum ( format testeur ) perfume bottle",
-    "imageUrl": "https://thefragrancesecrets.com/cdn/shop/files/Marc-Antoine_Barrois_Ganymede_Extrait_De_Parfum_50ML_unisex_perfume_bottle_side.jpg?v=1777988271&width=1946",
-    "sourceUrl": "https://thefragrancesecrets.com/products/marc-antoine-barrois-ganymede-extrait-50ml-unisex-oriental-spicy-perfume",
-    "localImage": "/images/parfums/marc-antoine-barrois-ganymede-extrait-50ml-extrait-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 48,
-        "nom": "Marc-Antoine Barrois Ganymède Extrait 50ml Extrait De Parfum ( format testeur )",
-        "type": "testeur",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "mauboussin a la folie",
-    "representativeName": "Mauboussin À La Folie 100ml Eau De Parfum",
-    "searchQuery": "Mauboussin À La Folie 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://i.notino.com/view/mauboussin/maualfw_aedp20_02__8.jpg",
-    "sourceUrl": "https://www.notino.fr/mauboussin/a-la-folie-eau-de-parfum-pour-femme/",
-    "localImage": "/images/parfums/mauboussin-a-la-folie-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 49,
-        "nom": "Mauboussin À La Folie 100ml Eau De Parfum + Lait 75ml + Miniature 20ml + Sac Bandoulière",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "mauboussin pour elle",
-    "representativeName": "Mauboussin Pour Elle 100ml Eau De Parfum",
-    "searchQuery": "Mauboussin Pour Elle 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://shouet.com/3028-tm_thickbox_default/mauboussin-pour-elle-eau-de-parfum.jpg",
-    "sourceUrl": "https://shouet.com/eau-de-parfum/378-mauboussin-pour-elle-eau-de-parfum.html",
-    "localImage": "/images/parfums/mauboussin-pour-elle-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 50,
-        "nom": "Mauboussin Pour Elle 100ml Eau De Parfum + Lait 75ml + Miniature 20ml + Sac Bandoulière",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "mauboussin pour lui in black",
-    "representativeName": "Mauboussin Pour Lui In Black 100ml Eau De Parfum",
-    "searchQuery": "Mauboussin Pour Lui In Black 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_mq/mauboussin/3760048795548_01-o/pour-lui-in-black___200212.jpg",
-    "sourceUrl": "",
-    "localImage": "/images/parfums/mauboussin-pour-lui-in-black-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 51,
-        "nom": "Mauboussin Pour Lui In Black 100ml Eau De Parfum + Miniature 20ml + Gel Douche 75ml + Sac Bandoulière",
-        "type": "coffret",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "mont blanc individuel",
-    "representativeName": "Mont Blanc Individuel 75ml Eau De Toilette ( Format Testeur )",
-    "searchQuery": "Mont Blanc Individuel 75ml Eau De Toilette ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/montblanc/EQP426DU47C-1/0/giKZWJts4U-1.jpg",
-    "sourceUrl": "https://sephora.in/product/montblanc-individuel-eau-de-toilette-v-75ml",
-    "localImage": "/images/parfums/mont-blanc-individuel-75ml-eau-de-toilette-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 52,
-        "nom": "Mont Blanc Individuel 75ml Eau De Toilette ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "montale arabians tonka",
-    "representativeName": "Montale Arabians Tonka 100ml Eau De Parfum",
-    "searchQuery": "Montale Arabians Tonka 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "http://zacshop.com/cdn/shop/files/MontaleArabianTonka1.webp?v=1701701555",
-    "sourceUrl": "https://zacshop.com/products/montale-arabians-tonka-for-unisex-eau-de-parfum-100ml",
-    "localImage": "/images/parfums/montale-arabians-tonka-100ml-eau-de-parfum.webp",
-    "status": "validated",
-    "products": [
-      {
-        "index": 53,
-        "nom": "Montale Arabians Tonka 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "montale intense cafe",
-    "representativeName": "Montale Intense Café 100ml Eau De Parfum",
-    "searchQuery": "Montale Intense Café 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://i.notino.com/view/montale/mntincu_aedp20_02__12.jpg",
-    "sourceUrl": "https://www.notino.co.uk/montale/intense-cafe-eau-de-parfum-unisex/",
-    "localImage": "/images/parfums/montale-intense-cafe-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 54,
-        "nom": "Montale Intense Café 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "montale oud tobacco",
-    "representativeName": "Montale Oud Tobacco 100ml Eau De Parfum",
-    "searchQuery": "Montale Oud Tobacco 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.idealo.com/folder/Product/200886/7/200886725/s1_produktbild_max_5/montale-oud-tobacco-eau-de-parfum-100ml.jpg",
-    "sourceUrl": "https://www.idealo.de/preisvergleich/OffersOfProduct/200886725_-oud-tobacco-eau-de-parfum-100ml-montale.html",
-    "localImage": "/images/parfums/montale-oud-tobacco-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 55,
-        "nom": "Montale Oud Tobacco 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "montale starry nights",
-    "representativeName": "Montale Starry Nights 100ml Eau De Parfum",
-    "searchQuery": "Montale Starry Nights 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://i.notino.com/view/montale/mntstnu_aedp20_01__2.jpg",
-    "sourceUrl": "https://www.notino.co.uk/montale/starry-nights-eau-de-parfum-unisex/",
-    "localImage": "/images/parfums/montale-starry-nights-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 56,
-        "nom": "Montale Starry Nights 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "montale sweet vanilla",
-    "representativeName": "Montale Sweet Vanilla 100ml Eau De Parfum",
-    "searchQuery": "Montale Sweet Vanilla 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_mq/montale/mntsvau_aedp10_02-o/sweet-vanilla___171004.jpg",
-    "sourceUrl": "https://www.notino.co.uk/montale/sweet-vanilla-eau-de-parfum-unisex/",
-    "localImage": "/images/parfums/montale-sweet-vanilla-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 57,
-        "nom": "Montale Sweet Vanilla 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "narciso rodriguez for her intense intense",
-    "representativeName": "Narciso Rodriguez For Her Intense 100ml Eau De Parfum Intense",
-    "searchQuery": "Narciso Rodriguez For Her Intense 100ml Eau De Parfum Intense perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/narciso-rodriguez/3423222121297_03/for-her-intense___250131.jpg",
-    "sourceUrl": "https://www.notino.fr/narciso-rodriguez/for-her-intense-eau-de-parfum-pour-femme/",
-    "localImage": "/images/parfums/narciso-rodriguez-for-her-intense-100ml-eau-de-parfum-intense.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 58,
-        "nom": "Narciso Rodriguez For Her Intense 100ml Eau De Parfum Intense + Lait Corps 50ml + Miniature 10ml",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "narciso rodriguez poudree",
-    "representativeName": "Narciso Rodriguez Poudrée 90ml Eau De Parfum",
-    "searchQuery": "Narciso Rodriguez Poudrée 90ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://i.notino.com/view/narciso-rodriguez/narnapw_aedp20_02__2.jpg",
-    "sourceUrl": "https://www.notino.at/narciso-rodriguez/narciso-poudree-eau-de-parfum-fur-damen/",
-    "localImage": "/images/parfums/narciso-rodriguez-poudree-90ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 59,
-        "nom": "Narciso Rodriguez Poudrée 90ml Eau De Parfum + Miniature 10ml",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "nina ricci l air du temps",
-    "representativeName": "Nina Ricci L'air Du Temps 100ml Eau De Toilette ( Format Testeur )",
-    "searchQuery": "Nina Ricci L'air Du Temps 100ml Eau De Toilette ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://i.notino.com/detail_zoom/nina-ricci/3137370302131_01-o/nina-ricci-lair-du-temps-eau-de-parfum-pour-femme-100-ml_.jpg",
-    "sourceUrl": "https://foodbrats.com/lair-nina-ricci-100-ml-lair-du-temps-eau-de-toilette/",
-    "localImage": "/images/parfums/nina-ricci-l-air-du-temps-100ml-eau-de-toilette-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 60,
-        "nom": "Nina Ricci L'air Du Temps 100ml Eau De Toilette ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "nina ricci love in paris",
-    "representativeName": "Nina Ricci Love In Paris 50ml Eau De Parfum ( Format Testeur )",
-    "searchQuery": "Nina Ricci Love In Paris 50ml Eau De Parfum ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_lq/nina-ricci/3137370183822_01-o/love-in-paris___130416.jpg",
-    "sourceUrl": "https://www.notino.fr/nina-ricci/love-in-paris-eau-de-parfum-pour-femme/",
-    "localImage": "/images/parfums/nina-ricci-love-in-paris-50ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 61,
-        "nom": "Nina Ricci Love In Paris 50ml Eau De Parfum ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "nina ricci nina fleur",
-    "representativeName": "Nina Ricci Nina Fleur 80ml Eau De Toilette",
-    "searchQuery": "Nina Ricci Nina Fleur 80ml Eau De Toilette perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_mq/nina-ricci/3137370359494_02-o/nina-le-parfum___230609.jpg",
-    "sourceUrl": "https://www.notino.co.uk/nina-ricci/nina-le-parfum-eau-de-parfum-for-women/",
-    "localImage": "/images/parfums/nina-ricci-nina-fleur-80ml-eau-de-toilette.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 62,
-        "nom": "Nina Ricci Nina Fleur 80ml Eau De Toilette + Lotion Corps 75ml",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "nishane hacivat",
-    "representativeName": "Nishane Hacivat 100ml Extrait De Parfum",
-    "searchQuery": "Nishane Hacivat 100ml Extrait De Parfum perfume bottle",
-    "imageUrl": "https://wholesalekw.com/cdn/shop/files/JeanLouisScherrer2forWomenEDT100mL_6.jpg?v=1694510713&width=2048",
-    "sourceUrl": "https://wholesalekw.com/products/nishane-hacivat-extrait-de-parfum-for-unisex-100ml",
-    "localImage": "/images/parfums/nishane-hacivat-100ml-extrait-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 63,
-        "nom": "Nishane Hacivat 100ml Extrait De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "paco rabanne paco rabanne rabanne invictus elixir",
-    "representativeName": "Paco Rabanne Paco Rabanne Rabanne Invictus Elixir 100ml Eau De Parfum ( Format Testeur )",
-    "searchQuery": "Paco Rabanne Paco Rabanne Rabanne Invictus Elixir 100ml Eau De Parfum ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://www.parfumdo.com/120396-large_default/invictus-elixir-parfum-elixir.jpg",
-    "sourceUrl": "",
-    "localImage": "/images/parfums/paco-rabanne-paco-rabanne-rabanne-invictus-elixir-100ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 68,
-        "nom": "Paco Rabanne Paco Rabanne Rabanne Invictus Elixir 100ml Eau De Parfum ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "paco rabanne paco rabanne rabanne olympea elixir",
-    "representativeName": "Paco Rabanne Paco Rabanne Rabanne Olympea Elixir 80ml Eau De Parfum ( Format Testeur )",
-    "searchQuery": "Paco Rabanne Paco Rabanne Rabanne Olympea Elixir 80ml Eau De Parfum ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://www.tjhughes.co.uk/cdn/shop/files/5740468--Paco-Rabanne-Olympea-Eau-de-Parfum-80ml-10045553-Bottle-Lifestyle_1024x.jpg?v=1763722370",
-    "sourceUrl": "https://www.tjhughes.co.uk/products/paco-rabanne-olympea-eau-de-parfum-80ml-1",
-    "localImage": "/images/parfums/paco-rabanne-paco-rabanne-rabanne-olympea-elixir-80ml-eau-de-parfum-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 69,
-        "nom": "Paco Rabanne Paco Rabanne Rabanne Olympea Elixir 80ml Eau De Parfum ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "paco rabanne pure xs",
-    "representativeName": "Paco Rabanne Pure Xs 100ml Eau De Toilette",
-    "searchQuery": "Paco Rabanne Pure Xs 100ml Eau De Toilette perfume bottle",
-    "imageUrl": "https://i.notino.com/zoomMobile/paco-rabanne/3349668545728_02-o__8.jpg",
-    "sourceUrl": "https://www.notino.co.uk/paco-rabanne/pure-xs-eau-de-toilette-for-men/",
-    "localImage": "/images/parfums/paco-rabanne-pure-xs-100ml-eau-de-toilette.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 70,
-        "nom": "Paco Rabanne Pure Xs 100ml Eau De Toilette",
-        "type": "standard",
-        "genre": "Homme"
-      }
-    ]
-  },
-  {
-    "groupKey": "paloma picasso",
-    "representativeName": "Paloma Picasso 100ml Eau De Toilette ( Format Testeur )",
-    "searchQuery": "Paloma Picasso 100ml Eau De Toilette ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://cdn.notinoimg.com/detail_main_hq/paloma-picasso/3614273532990_02-o/paloma-picasso-mon-parfum___230313.jpg",
-    "sourceUrl": "https://www.notino.fr/paloma-picasso/paloma-picasso-mon-eau-de-toilette-pour-femme/",
-    "localImage": "/images/parfums/paloma-picasso-100ml-eau-de-toilette-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 71,
-        "nom": "Paloma Picasso 100ml Eau De Toilette ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "tiziana terenzi kirke",
-    "representativeName": "Tiziana Terenzi Kirké 100ml Eau De Parfum",
-    "searchQuery": "Tiziana Terenzi Kirké 100ml Eau De Parfum perfume bottle",
-    "imageUrl": "https://parfumopt24.ru/d/hgfgfhh.jpg",
-    "sourceUrl": "https://parfumopt24.ru/catalog/product/tiziana-terenzi-kirke-extrait-de-parfum-unisex-100-ml-kopiya",
-    "localImage": "/images/parfums/tiziana-terenzi-kirke-100ml-eau-de-parfum.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 74,
-        "nom": "Tiziana Terenzi Kirké 100ml Eau De Parfum",
-        "type": "standard",
-        "genre": "Mixte"
-      }
-    ]
-  },
-  {
-    "groupKey": "versace l homme",
-    "representativeName": "Versace L'homme 100ml Eau De Toilette ( Format Testeur )",
-    "searchQuery": "Versace L'homme 100ml Eau De Toilette ( Format Testeur ) perfume bottle",
-    "imageUrl": "https://www.la-parfumerie-discount.fr/3642-large_default/versace-l-homme-100ml.jpg",
-    "sourceUrl": "",
-    "localImage": "/images/parfums/versace-l-homme-100ml-eau-de-toilette-format-testeur.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 75,
-        "nom": "Versace L'homme 100ml Eau De Toilette ( Format Testeur )",
-        "type": "testeur",
-        "genre": "Homme"
       }
     ]
   },
@@ -1235,29 +538,12 @@
     "searchQuery": "Yves Saint Laurent Libre 50ml Eau De Parfum perfume bottle",
     "imageUrl": "https://statics.docmorris.de/static/produkte/GTKM39XK/docmorris/ps420r/yves-saint-laurent-libre-eau-de-parfum-50ml-0-05-l-GTKM39XK-right-1743408170584281.jpeg",
     "sourceUrl": "https://www.docmorris.de/yves-saint-laurent-libre-eau-de-parfum-50ml/GTKM39XK",
-    "localImage": "/images/parfums/yves-saint-laurent-libre-50ml-eau-de-parfum.jpg",
+    "localImage": "/images/parfums/yves-saint-laurent-libre-50ml-eau-de-parfum.avif",
     "status": "validated",
     "products": [
       {
-        "index": 76,
-        "nom": "Yves Saint Laurent Libre 50ml Eau De Parfum + Miniature 10ml",
-        "type": "coffret",
-        "genre": "Femme"
-      }
-    ]
-  },
-  {
-    "groupKey": "zadig voltaire zadig l intense intense",
-    "representativeName": "Zadig & Voltaire Zadig L'intense 90ml Eau De Parfum Intense",
-    "searchQuery": "Zadig & Voltaire Zadig L'intense 90ml Eau De Parfum Intense perfume bottle",
-    "imageUrl": "https://fimgs.net/mdimg/perfume-thumbs/s.39359.2x.jpg",
-    "sourceUrl": "https://www.fragrantica.fr/parfum/Zadig-Voltaire/Zadig-L-Intense-125544.html",
-    "localImage": "/images/parfums/zadig-and-voltaire-zadig-l-intense-90ml-eau-de-parfum-intense.jpg",
-    "status": "validated",
-    "products": [
-      {
-        "index": 77,
-        "nom": "Zadig & Voltaire Zadig L'intense 90ml Eau De Parfum Intense",
+        "index": 32,
+        "nom": "Yves Saint Laurent Libre 90ml Eau De Parfum",
         "type": "standard",
         "genre": "Femme"
       }
